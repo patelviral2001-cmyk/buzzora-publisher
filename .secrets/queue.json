@@ -10860,5 +10860,299 @@
       "facebook": "1852523946057717",
       "youtube": "MazQaDVwRVc"
     }
+  },
+  {
+    "id": "2026-12-01-P1",
+    "edition": "editions/2026-12-01",
+    "key": "P1",
+    "due_ist": "2026-12-01T08:00:00",
+    "kind": "post",
+    "files": [
+      "this-week-1-dec.jpg"
+    ],
+    "text": "Four dates this week.\n\nPanchayat Season 5 lands on Prime Video on Thursday, 3 December. On Friday, 4 December: Shraddha Kapoor's Eetha and Vijay Sethupathi's Train (Mysskin) open in cinemas, and O Saathi Re, with Aditi Rao Hydari, Arjun Rampal and Avinash Tiwary, starts on Netflix.\n\nWhich one gets your Friday?\n\nSource: Prime Video; IANS (Train, cleared U/A); Esquire India / Filmibeat (Eetha); The Hollywood Reporter India (O Saathi Re)\nPhoto: Shraddha Kapoor, Bollywood Hungama, CC BY 3.0 · via Wikimedia Commons.\n\n#Buzzora #ThisWeek #Panchayat5 #Eetha #Train #OSaathiRe #TheDrop",
+    "yt_title": null,
+    "tags": [],
+    "meta": {
+      "story_id": "2026-12-01-this-week-1-dec",
+      "vertical": "THE DROP",
+      "format": "list",
+      "industry": "ott",
+      "hook_type": "number"
+    },
+    "skip": [],
+    "media_base": "https://raw.githubusercontent.com/patelviral2001-cmyk/buzzora-media/main/2026-12-01",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-01-R1",
+    "edition": "editions/2026-12-01",
+    "key": "R1",
+    "due_ist": "2026-12-01T09:00:00",
+    "kind": "reel",
+    "files": [
+      "rishab-shetty-iffi-best-actor-47-years-post.mp4"
+    ],
+    "text": "Rishab Shetty just ended a 47-year wait.\n\nHe won the Silver Peacock for Best Actor at the 57th International Film Festival of India in Goa, which closed on 28 November, for Kantara: A Legend – Chapter 1. The award carries ₹15 lakh. The last Kannada actor to win it was Shankar Nag, in 1979, for Ondanondu Kaladalli.\n\nThe same night, Tiago Guedes's Aquí took the Golden Peacock. Aanand L. Rai chaired the jury.\n\nSource: The Hollywood Reporter India; Deccan Herald; Sacnilk; Wikipedia (Shankar Nag)\nPhotos: Rishab Shetty, Rudhra Varma, CC BY-SA 4.0 · Shankar Nag (bust, Indiranagar), SerChevalerie, CC BY-SA 3.0 · Rishab Shetty, Narendra Modi, CC BY 3.0 · Rukmini Vasanth, Nimma Upendra, CC BY 3.0 · via Wikimedia Commons. Shared under CC BY-SA.\nNo music track is used.\n\n#Buzzora #RishabShetty #Kantara #KantaraChapter1 #IFFI2026 #ShankarNag #KannadaCinema",
+    "yt_title": "Rishab Shetty Wins IFFI 2026 Best Actor for Kantara Chapter 1, First for Kannada Since 1979",
+    "tags": [
+      "Rishab Shetty",
+      "IFFI 2026",
+      "Kantara Chapter 1",
+      "Rishab Shetty IFFI Best Actor",
+      "Silver Peacock",
+      "Shankar Nag",
+      "Buzzora"
+    ],
+    "meta": {
+      "story_id": "2026-12-01-rishab-shetty-iffi-best-actor-47-years",
+      "vertical": "BUZZ NOW",
+      "format": "news",
+      "industry": "kannada",
+      "hook_type": "name-first",
+      "length": "standard",
+      "visual": "still",
+      "audio": "temp",
+      "vo": false
+    },
+    "skip": [],
+    "media_base": "https://raw.githubusercontent.com/patelviral2001-cmyk/buzzora-media/main/2026-12-01",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-01-C1",
+    "edition": "editions/2026-12-01",
+    "key": "C1",
+    "due_ist": "2026-12-01T10:30:00",
+    "kind": "carousel",
+    "files": [
+      "rs-01.jpg",
+      "rs-02.jpg",
+      "rs-03.jpg",
+      "rs-04.jpg",
+      "rs-05.jpg",
+      "rs-06.jpg"
+    ],
+    "text": "IFFI's Best Actor. Here's the road.\n\nRishab Shetty won the Silver Peacock in Goa on 28 November, the first for a Kannada actor since Shankar Nag in 1979.\n\n2016: he directed Kirik Party, starring Rakshit Shetty. It was also Rashmika Mandanna's debut.\n2018: Sarkari Hi. Pra. Shaale Kasaragodu, with Anant Nag (Shankar Nag's elder brother), won the National Award for Best Children's Film.\n2022: Kantara. He wrote, directed and starred, and won the National Award for Best Actor.\n2025: Kantara: A Legend – Chapter 1, with Rukmini Vasanth. Now IFFI's Best Actor.\n\nKantara or Chapter 1?\n\nSource: The Hollywood Reporter India; Deccan Herald; Wikipedia\nPhotos: Rishab Shetty, Narendra Modi, CC BY 3.0 · Rakshit Shetty, Movie89buff, CC BY-SA 4.0 · Rashmika Mandanna, Bollywood Hungama, CC BY 3.0 · Anant Nag, Film Companion South, CC BY 3.0 · Rishab Shetty, Rudhra Varma, CC BY-SA 4.0 · Rukmini Vasanth, Nimma Upendra, CC BY 3.0 · via Wikimedia Commons. Shared under CC BY-SA.\n\n#Buzzora #RishabShetty #Kantara #KirikParty #IFFI2026 #KannadaCinema",
+    "yt_title": null,
+    "tags": [],
+    "meta": {
+      "story_id": "2026-12-01-rishab-shetty-road-to-iffi",
+      "vertical": "DEEP CUT",
+      "format": "list",
+      "industry": "kannada",
+      "hook_type": "claim"
+    },
+    "skip": [],
+    "media_base": "https://raw.githubusercontent.com/patelviral2001-cmyk/buzzora-media/main/2026-12-01",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-01-R2",
+    "edition": "editions/2026-12-01",
+    "key": "R2",
+    "due_ist": "2026-12-01T11:30:00",
+    "kind": "reel",
+    "files": [
+      "daddy-cool-king-srk-kareena-post.mp4"
+    ],
+    "text": "Shah Rukh Khan brought back a 1976 disco hit. And a co-star.\n\nDaddy Cool (King Version), the second song from King, is out on YouTube. It reworks Boney M.'s 1976 song with Hindi lyrics by Kumaar, and Vaibhavi Merchant choreographed it. Kareena Kapoor Khan joins him, their first on-screen pairing since Ra.One (2011).\n\nSiddharth Anand's King, with Suhana Khan and Deepika Padukone, opens in cinemas on 24 December.\n\nSource: Outlook India; UNI; Hindusthan Samachar; Wikipedia (King, Ra.One)\nPhotos: Shah Rukh Khan, Bollywood Hungama, CC BY 3.0 · Kareena Kapoor Khan, Bollywood Hungama, CC BY 3.0 · Siddharth Anand, Bollywood Hungama, CC BY 3.0 · via Wikimedia Commons.\nNo music track is used.\n\n#Buzzora #DaddyCool #King #ShahRukhKhan #KareenaKapoorKhan #ListenUp",
+    "yt_title": "Daddy Cool Song from King: Shah Rukh Khan and Kareena Kapoor Khan Together Again | Buzzora",
+    "tags": [
+      "Daddy Cool",
+      "Daddy Cool King",
+      "King song",
+      "Shah Rukh Khan",
+      "Kareena Kapoor Khan",
+      "King movie",
+      "Buzzora"
+    ],
+    "meta": {
+      "story_id": "2026-12-01-daddy-cool-king-srk-kareena",
+      "vertical": "LISTEN UP",
+      "format": "news",
+      "industry": "bollywood",
+      "hook_type": "name-first",
+      "length": "standard",
+      "visual": "still",
+      "audio": "temp",
+      "vo": false
+    },
+    "skip": [],
+    "media_base": "https://raw.githubusercontent.com/patelviral2001-cmyk/buzzora-media/main/2026-12-01",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-01-P2",
+    "edition": "editions/2026-12-01",
+    "key": "P2",
+    "due_ist": "2026-12-01T13:00:00",
+    "kind": "post",
+    "files": [
+      "iffi-2026-golden-peacock-aqui.jpg"
+    ],
+    "text": "IFFI's top prize: Aquí.\n\nTiago Guedes's Aquí won the Golden Peacock at the 57th International Film Festival of India in Goa, which closed on 28 November. Rishab Shetty won Best Actor for Kantara: A Legend – Chapter 1. Volker Schlöndorff was named Best Director for Visitation, and Maya O'Rourke Best Actress for The Meltdown. Aanand L. Rai chaired the jury.\n\nSource: The Hollywood Reporter India; ETV Bharat; Daily Pioneer\n\n\n#Buzzora #IFFI2026 #IFFIGoa #GoldenPeacock #CultureCheck",
+    "yt_title": null,
+    "tags": [],
+    "meta": {
+      "story_id": "2026-12-01-iffi-2026-golden-peacock-aqui",
+      "vertical": "CULTURE CHECK",
+      "format": "news",
+      "industry": "other",
+      "hook_type": "claim"
+    },
+    "skip": [],
+    "media_base": "https://raw.githubusercontent.com/patelviral2001-cmyk/buzzora-media/main/2026-12-01",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-01-R3",
+    "edition": "editions/2026-12-01",
+    "key": "R3",
+    "due_ist": "2026-12-01T14:00:00",
+    "kind": "reel",
+    "files": [
+      "vada-chennai-before-om-post.mp4"
+    ],
+    "text": "Watch Vada Chennai before O.M.\n\nDhanush has a gangster saga still waiting for part two. Vetrimaaran wrote and directed Vada Chennai (2018) as the first part of a planned trilogy: a carrom player in north Chennai gets pulled into a war between two gangsters. Andrea Jeremiah and Ameer co-star.\n\nOn Vada Chennai 2, Dhanush said in April that it's \"closer than you think.\" There's no date yet. Meanwhile, Dhanush's O.M: Operation Mole is in cinemas.\n\nSource: Wikipedia; Box Office Mojo (synopsis); MovieCrow / Pinkvilla (Dhanush on the sequel)\nPhotos: Dhanush, Dani Charles, Silverscreen, CC BY-SA 3.0 · Vetrimaaran, Silverscreen, CC BY-SA 3.0 · Dhanush, Bollywood Hungama, CC BY 3.0 · Andrea Jeremiah, Rajkumar R, CC BY-SA 2.0 · via Wikimedia Commons. Shared under CC BY-SA.\nNo music track is used.\n\n#Buzzora #VadaChennai #OM #OperationMole #Dhanush #Vetrimaaran #WatchThis",
+    "yt_title": "Watch Vada Chennai Before O.M: Dhanush and Vetrimaaran's Gangster Saga, Part 2 Pending | Buzzora",
+    "tags": [
+      "Vada Chennai",
+      "Vada Chennai 2",
+      "O.M",
+      "O.M Operation Mole",
+      "Dhanush",
+      "Vetrimaaran",
+      "Buzzora"
+    ],
+    "meta": {
+      "story_id": "2026-12-01-vada-chennai-before-om",
+      "vertical": "WATCH THIS",
+      "format": "recommendation",
+      "industry": "tamil",
+      "hook_type": "name-first",
+      "length": "standard",
+      "visual": "still",
+      "audio": "temp",
+      "vo": false
+    },
+    "skip": [],
+    "media_base": "https://raw.githubusercontent.com/patelviral2001-cmyk/buzzora-media/main/2026-12-01",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-01-C2",
+    "edition": "editions/2026-12-01",
+    "key": "C2",
+    "due_ist": "2026-12-01T15:30:00",
+    "kind": "carousel",
+    "files": [
+      "an-01.jpg",
+      "an-02.jpg",
+      "an-03.jpg",
+      "an-04.jpg",
+      "an-05.jpg",
+      "an-06.jpg"
+    ],
+    "text": "Animal is 3 today.\n\nSandeep Reddy Vanga's film opened on 1 December 2023 with ₹116 crore worldwide on day one, per T-Series. Five faces of it:\n\nRashmika Mandanna as Geetanjali, the wife who pushes back.\nBobby Deol as Abrar Haque, a villain without a single line.\nAnil Kapoor as Balbir Singh, the father.\nTriptii Dimri as Zoya, a small role that became her breakout.\nSandeep Reddy Vanga, who teased Animal Park after the credits. He has said it comes after his Prabhas film, Spirit.\n\nReady for Animal Park?\n\nSource: Deccan Herald (T-Series day-one figure); Wikipedia; Siasat (Vanga on Animal Park)\nPhotos: Ranbir Kapoor, Bollywood Hungama, CC BY 3.0 · Rashmika Mandanna, Bollywood Hungama, CC BY 3.0 · Bobby Deol, Bollywood Hungama, CC BY 3.0 · Anil Kapoor, U.S. Embassy New Delhi, public domain · Triptii Dimri, Bollywood Hungama, CC BY 3.0 · Sandeep Reddy Vanga, Dripen, CC BY-SA 4.0 · via Wikimedia Commons. Shared under CC BY-SA.\n\n#Buzzora #Animal #RanbirKapoor #BobbyDeol #AnimalPark #SandeepReddyVanga #DeepCut",
+    "yt_title": null,
+    "tags": [],
+    "meta": {
+      "story_id": "2026-12-01-animal-turns-3",
+      "vertical": "DEEP CUT",
+      "format": "anniversary",
+      "industry": "bollywood",
+      "hook_type": "number"
+    },
+    "skip": [],
+    "media_base": "https://raw.githubusercontent.com/patelviral2001-cmyk/buzzora-media/main/2026-12-01",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-01-R4",
+    "edition": "editions/2026-12-01",
+    "key": "R4",
+    "due_ist": "2026-12-01T17:00:00",
+    "kind": "reel",
+    "files": [
+      "odiyan-manju-warrier-prithviraj-karan-johar-post.mp4"
+    ],
+    "text": "Manju Warrier has made an Odiyan before. This one is new.\n\nRahul Sadasivan, the director of Bramayugam, has wrapped the shoot of Odiyan, a horror thriller with Prithviraj and Manju Warrier. It's Karan Johar's Dharma Productions' first Malayalam film, co-produced with Prithviraj Productions, and it's being made in Malayalam, Tamil, Telugu, Kannada and Hindi.\n\nSame title, different film: Mohanlal's Odiyan (2018) also starred Manju Warrier.\n\nSource: Onmanorama (shoot wrap, 18 Nov); The Hollywood Reporter India; Wikipedia\nPhotos: Manju Warrier, Irfan_kottaparamban, CC BY 3.0 · Karan Johar, Bollywood Hungama, CC BY 3.0 · Mohanlal, Bollywood Hungama, CC BY 3.0 · Mammootty, Firoze Edassery, CC BY-SA 4.0 · Prithviraj Sukumaran, Bollywood Hungama, CC BY 3.0 · via Wikimedia Commons. Shared under CC BY-SA.\nNo music track is used.\n\n#Buzzora #Odiyan #ManjuWarrier #Prithviraj #KaranJohar #RahulSadasivan #Malayalam",
+    "yt_title": "Odiyan: Prithviraj and Manju Warrier Horror Thriller Wraps; Karan Johar's First Malayalam Film",
+    "tags": [
+      "Odiyan",
+      "Odiyan movie",
+      "Manju Warrier",
+      "Prithviraj",
+      "Karan Johar",
+      "Rahul Sadasivan",
+      "Bramayugam director",
+      "Buzzora"
+    ],
+    "meta": {
+      "story_id": "2026-12-01-odiyan-manju-warrier-prithviraj-karan-johar",
+      "vertical": "BUZZ NOW",
+      "format": "news",
+      "industry": "malayalam",
+      "hook_type": "name-first",
+      "length": "standard",
+      "visual": "still",
+      "audio": "temp",
+      "vo": false
+    },
+    "skip": [],
+    "media_base": "https://raw.githubusercontent.com/patelviral2001-cmyk/buzzora-media/main/2026-12-01",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-01-P3",
+    "edition": "editions/2026-12-01",
+    "key": "P3",
+    "due_ist": "2026-12-01T18:30:00",
+    "kind": "post",
+    "files": [
+      "udit-narayan-71.jpg"
+    ],
+    "text": "Udit Narayan turns 71 today.\n\nHe has five Filmfare Awards and is the only male singer to win in three different decades: the 1980s, 1990s and 2000s. His National Awards came for 'Mitwa' (Lagaan) and 'Yeh Taara Woh Taara' (Swades). Padma Bhushan, 2016.\n\nOne Udit song you still know every word of?\n\nSource: Wikipedia (Udit Narayan; awards list)\nPhoto: Udit Narayan, Bollywood Hungama, CC BY 3.0 · via Wikimedia Commons.\n\n#Buzzora #UditNarayan #ListenUp #DeepCut #Bollywood",
+    "yt_title": null,
+    "tags": [],
+    "meta": {
+      "story_id": "2026-12-01-udit-narayan-71",
+      "vertical": "DEEP CUT",
+      "format": "anniversary",
+      "industry": "music",
+      "hook_type": "name-first"
+    },
+    "skip": [],
+    "media_base": "https://raw.githubusercontent.com/patelviral2001-cmyk/buzzora-media/main/2026-12-01",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-01-C3",
+    "edition": "editions/2026-12-01",
+    "key": "C3",
+    "due_ist": "2026-12-01T21:00:00",
+    "kind": "carousel",
+    "files": [
+      "dv-01.jpg",
+      "dv-02.jpg",
+      "dv-03.jpg",
+      "dv-04.jpg",
+      "dv-05.jpg",
+      "dv-06.jpg"
+    ],
+    "text": "Before Vada Chennai 2, four films.\n\nDhanush and Vetrimaaran have made four films together:\nPolladhavan (2007): Vetrimaaran's debut. A stolen motorbike sets it off.\nAadukalam (2011): six National Awards, including Best Actor and Best Director. Taapsee Pannu's first Tamil film.\nVada Chennai (2018): part one of a planned trilogy, with Andrea Jeremiah and Ameer.\nAsuran (2019): Manju Warrier's Tamil debut, and Dhanush's second National Award for Best Actor.\n\nNext: Vada Chennai 2. \"Closer than you think,\" Dhanush said in April. No date yet.\n\nTheir best one?\n\nSource: Wikipedia; MovieCrow / Pinkvilla (Dhanush on the sequel)\nPhotos: Dhanush, Dani Charles, Silverscreen, CC BY-SA 3.0 · Dhanush, Bollywood Hungama, CC BY 3.0 · Taapsee Pannu, Bollywood Hungama, CC BY 3.0 · Andrea Jeremiah, Rajkumar R, CC BY-SA 2.0 · Manju Warrier, Irfan_kottaparamban, CC BY 3.0 · Vetrimaaran, Silverscreen, CC BY-SA 3.0 · via Wikimedia Commons. Shared under CC BY-SA.\n\n#Buzzora #Dhanush #Vetrimaaran #VadaChennai #Asuran #Aadukalam #DeepCut",
+    "yt_title": null,
+    "tags": [],
+    "meta": {
+      "story_id": "2026-12-01-dhanush-vetrimaaran-four-films",
+      "vertical": "DEEP CUT",
+      "format": "list",
+      "industry": "tamil",
+      "hook_type": "number"
+    },
+    "skip": [],
+    "media_base": "https://raw.githubusercontent.com/patelviral2001-cmyk/buzzora-media/main/2026-12-01",
+    "status": "queued"
   }
 ]
