@@ -11222,7 +11222,10 @@
     },
     "skip": [],
     "media_base": "https://raw.githubusercontent.com/patelviral2001-cmyk/buzzora-media/main/2026-12-02",
-    "status": "queued"
+    "status": "queued",
+    "staged": {
+      "facebook": "122134057389475707"
+    }
   },
   {
     "id": "2026-12-02-R1",
