@@ -10894,10 +10894,11 @@
     },
     "skip": [],
     "media_base": "https://raw.githubusercontent.com/patelviral2001-cmyk/buzzora-media/main/2026-12-01",
-    "status": "queued",
+    "status": "failed",
     "staged": {
       "facebook": "122133879561475707"
-    }
+    },
+    "error": "instagram: HTTP 400 on https://graph.facebook.com/v21.0/17841423692689376/media_publish\n{\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"The media is not ready to be published. Please wait a moment.\",\"error_user_title\":\"Cannot publish\",\"fbtrace_id\":\"AaTPe78m3I0jBtZaaspH5ry\"}}"
   },
   {
     "id": "2026-12-01-R1",
