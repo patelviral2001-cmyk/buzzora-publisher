@@ -11392,11 +11392,17 @@
     },
     "skip": [],
     "media_base": "https://raw.githubusercontent.com/patelviral2001-cmyk/buzzora-media/main/2026-12-03",
-    "status": "queued",
+    "status": "published",
     "staged": {
       "facebook": "2398445500914237",
       "youtube": "E4FLfiDRKOA"
-    }
+    },
+    "result": {
+      "facebook": "2398445500914237",
+      "youtube": "E4FLfiDRKOA",
+      "instagram": "18132306010870671"
+    },
+    "published_at": "2026-12-03T09:00:45.553283+05:30"
   },
   {
     "id": "2026-12-03-C1",
